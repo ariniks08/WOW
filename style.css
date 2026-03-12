@@ -1,0 +1,105 @@
+body {
+    font-family: "Times New Roman", Times, serif;
+    background-color: #b3d9e3;
+    margin: 0;
+    padding: 20px;
+    color: #353d40;
+}
+
+h1, h2, h3 {
+    color: #1f84a6;
+    text-align: center;
+}
+
+p {
+    line-height: 1.6;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+img {
+    display: block;
+    margin: 20px auto;
+    max-width: 80%;
+    border-radius: 10px;
+}
+.image-box {
+ position: relative;
+ display: inline-block;
+ border-radius: 10px;
+ box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+ transition: transform 0.3s, box-shadow 0.3s;
+}
+.overlay {
+ position: absolute;
+ inset: 0;
+ background: rgba(0,0,0,0.6);
+ color: white;
+ opacity: 0;
+ transition: 0.3s;
+}
+.image-box:hover .overlay { opacity: 1; }
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: #7cc6d6;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+.card {
+ position: relative;
+ width: 300px;
+ padding: 20px;
+ background: #027b96;
+ border-radius: 12px;
+ box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+ transition: 0.3s;
+}
+.card h3 {
+    color: #ffffff;
+    border-bottom: 2px solid #7cc6d6;
+    padding-bottom: 6px;
+}
+.card:hover {
+ transform: scale(1.05);
+ box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+.divider {
+ width: 80%;
+ height: 4px;
+ margin: 40px auto;
+ background: linear-gradient(to right, #0295bf, #0095ff);
+}
+.badge {
+ position: absolute;
+ top: -10px;
+ right: -10px;
+ background: crimson;
+ color: white;
+ padding: 5px 10px;
+ font-size: 12px;
+ border-radius: 20px;
+}
+.card-btn {
+ display: inline-block;
+ margin-top: 10px;
+ padding: 8px 16px;
+ background: #1f84a6;
+ color: white;
+ text-decoration: none;
+ border-radius: 20px;
+ transition: 0.3s;
+}
+
+.card-btn:hover {
+ background: #014f63;
+}
+.image-box img {  
+    transition: transform 0.3s, box-shadow 0.3s;  
+}  
+.image-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+}
